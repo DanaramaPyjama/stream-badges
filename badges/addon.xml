@@ -1,9 +1,9 @@
-<addon id="badges" name="Stream Badges" version="1.0" author="DanaramaPyjama" api="1">
+<addon id="badges" name="Stream Badges" version="1.1" author="DanaramaPyjama" api="1">
   <summary>Picture badges for the Choose a Version screen, from a badge pack you choose. For skins that show them, such as Skimpy Pyjamas.</summary>
   <page title="Stream Badges">
     <row list="preview" title="Badges in this pack" style="landscape"/>
   </page>
-  <setting id="pack" type="url" label="Badge pack address" default="https://raw.githubusercontent.com/kingsizew/badges/main/white_badges_v2.json"/>
+  <setting id="pack" type="url" label="Badge pack address" description="A Fusion badge pack. The add-on's README lists some to choose from." default="https://raw.githubusercontent.com/kingsizew/badges/main/white_badges_v2.json"/>
   <permissions>
     <web>raw.githubusercontent.com</web>
     <web>*.github.io</web>
