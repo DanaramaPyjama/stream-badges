@@ -1,4 +1,4 @@
-<addon id="badges" name="Stream Badges" version="1.1" author="DanaramaPyjama" api="1">
+<addon id="badges" name="Stream Badges" version="1.0.0" author="DanaramaPyjama" api="1">
   <summary>Picture badges for the Choose a Version screen, from a badge pack you choose. For skins that show them, such as Skimpy Pyjamas.</summary>
   <page title="Stream Badges">
     <row list="preview" title="Badges in this pack" style="landscape"/>
