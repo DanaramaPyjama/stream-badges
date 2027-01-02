@@ -60,4 +60,6 @@ Your skin decides when to show each one. `streams.includes.xml` in Skimpy Pyjama
 
 ## Credits
 
+Thanks to Doc, who makes Realfin, Viren, who makes [AIOStreams](https://github.com/Viren070/AIOStreams), and Din (Cedya), who makes [AIOMetadata](https://github.com/cedya77/aiometadata).
+
 The badges are [kingsizew's](https://github.com/kingsizew/badges). None are copied here: the add-on loads them from that repo.
